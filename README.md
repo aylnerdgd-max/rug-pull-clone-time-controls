@@ -27,7 +27,8 @@ Dataset labels are joined locally by `code/build_inputs.py` from the label repos
 | Labels and pair creation times | `https://github.com/kangmyoungseok/RugPull-Prediction-AI` (files `Dataset_v1.9.csv` for labels, `1. Labeling/Pairs_v2.1.csv` for creation times) | dataset labels; temporal split |
 | Verified Solidity source code | `https://github.com/tintinweb/smart-contract-sanctuary-ethereum` (folder `contracts/mainnet`) | model input |
 
-Please cite and consult these repositories for their terms of use. Only the 10,035 source files listed in `data/matched_tokens.csv` are used. Matching is not neutral (about 53% of rug pull records were matched against 74% of the others); see Section 3.1 of the paper.
+Please cite and consult these repositories for their terms of use. Please cite and consult these repositories for their terms of use.
+The label repository did not contain a licence file when accessed in December 2026; its maintainer was contacted and had not replied by the time of submission. For this reason no labels are redistributed here.
 
 ## Reproducing the results
 
@@ -90,3 +91,4 @@ Erdoğdu, A., & Yılmazcan, O. (2026). How much of code-based rug pull detection
 ## License
 
 Code: MIT (see `LICENSE`). The external data sources keep their own terms.
+
